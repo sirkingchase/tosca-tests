@@ -35,6 +35,67 @@
         "The quote is refused and the phone field explains why"
       ],
       "sha": "387c320452a348533c3d31675e7a70c824557d6b"
+    },
+    {
+      "id": "test_date_of_birth_age_limit.py::test_date_of_birth_minimum_age",
+      "file": "test_date_of_birth_age_limit.py",
+      "path": "",
+      "name": "Date of Birth accepts exactly 18 years old and rejects one day younger.",
+      "description": "",
+      "tags": [],
+      "steps": [
+        "Eighteen years ago",
+        "Open the home page with all four insurance options",
+        "Complete Enter Vehicle Data and go to Enter Insurant Data",
+        "A birth date exactly eighteen years ago is accepted",
+        "A birth date one day short of eighteen years is rejected"
+      ],
+      "sha": "673e0de66bc1011e68ca506606322f6bd744ae48"
+    },
+    {
+      "id": "test_salesforce_lead_record_id.py::test_lead_shows_record_id",
+      "file": "test_salesforce_lead_record_id.py",
+      "path": "",
+      "name": "A Sales user finds a Lead by email and checks its read-only Record Id.",
+      "description": "",
+      "tags": [],
+      "steps": [
+        "Sign in to Salesforce",
+        "Find the Lead by email and open its Details tab",
+        "Email and Record Id match the test data",
+        "Record Id matches the first fifteen characters in the address bar",
+        "Record Id is below My Custom Text Field in the left column",
+        "The info icon shows the help text",
+        "Record Id is read only"
+      ],
+      "sha": "3fd721b78f998447f9a0a7c0310be4bb23407754"
+    },
+    {
+      "id": "test_salesforce_lead_record_id.py::test_unknown_email_opens_no_lead",
+      "file": "test_salesforce_lead_record_id.py",
+      "path": "",
+      "name": "Searching for an email that does not exist reports a clear failure and opens nothing.",
+      "description": "",
+      "tags": [],
+      "steps": [
+        "Sign in to Salesforce",
+        "Searching for an unknown email finds no Lead"
+      ],
+      "sha": "3fd721b78f998447f9a0a7c0310be4bb23407754"
+    },
+    {
+      "id": "test_salesforce_lead_record_id.py::test_new_lead_gets_record_id",
+      "file": "test_salesforce_lead_record_id.py",
+      "path": "",
+      "name": "A new Lead shows its Record Id as soon as it is saved.",
+      "description": "Creates one Lead per run, named AutoTest and a timestamp. It is not deleted.",
+      "tags": [],
+      "steps": [
+        "Sign in to Salesforce",
+        "Create and save a new Lead",
+        "The new Lead shows its own Record Id"
+      ],
+      "sha": "3fd721b78f998447f9a0a7c0310be4bb23407754"
     }
   ]
 }

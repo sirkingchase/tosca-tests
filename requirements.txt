@@ -1,3 +1,4 @@
 tricentis-automation-sdk==1.0.1724
 pytest==9.2.0
 pytest-xdist==3.9.0
+tricentis-automation-pack-salesforce==0.1.11
