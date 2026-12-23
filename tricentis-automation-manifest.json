@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "framework": "pytest",
+  "generator": "tx 1.0.1724",
+  "paths": [
+    "."
+  ],
+  "tests": [
+    {
+      "id": "test_automobile_quote.py::test_automobile_quote",
+      "file": "test_automobile_quote.py",
+      "path": "",
+      "name": "A visitor requests an Automobile quote with fake data, picks Gold and sends it.",
+      "description": "",
+      "tags": [],
+      "steps": [
+        "Start date in two months",
+        "Fill quote up to price",
+        "Entered values survive going back and forth",
+        "Send Quote",
+        "The quote is confirmed as sent"
+      ],
+      "sha": "387c320452a348533c3d31675e7a70c824557d6b"
+    },
+    {
+      "id": "test_automobile_quote.py::test_automobile_quote_rejects_short_phone_number",
+      "file": "test_automobile_quote.py",
+      "path": "",
+      "name": "A visitor enters a 7 digit phone number; the site refuses to send the quote.",
+      "description": "",
+      "tags": [],
+      "steps": [
+        "Fill quote up to price",
+        "Send Quote with a phone number that is too short",
+        "The quote is refused and the phone field explains why"
+      ],
+      "sha": "387c320452a348533c3d31675e7a70c824557d6b"
+    }
+  ]
+}
